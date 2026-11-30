@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/rubiks-cube-solver-01-run-20261129.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/Confiker/rubiks-cube-bakri/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/Confiker/rubiks-cube-bakri/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129)
+
 # Rubik's Cube solver
 
 A solver for the 3x3x3 cube, written for make.fun's `rubiks-cube-solver-01`
